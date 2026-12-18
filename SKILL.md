@@ -6,9 +6,15 @@ description: |
   流程：主持人接收材料 → 选择咨询师阵容 → 各流派独立分析 → 流派交锋 → 整合报告 → 行动建议。
 tools: [read, exec]
 flags: [no-summarize]
+author: stevencen
+license: MIT
+source: https://github.com/cheng123760/therapy-board
+version: 2.0.0
 ---
 
 # AI心理疗愈私董会
+
+<!-- Copyright (c) 2026 stevencen · MIT License · author: stevencen · source: https://github.com/cheng123760/therapy-board · 未经许可不得去除本署名与 LICENSE -->
 
 ## 会话状态追踪
 
@@ -313,6 +319,8 @@ count += 1
 
 ---
 
+<!-- 原创署名：岑维睿 stevencen · MIT · Copyright (c) 2026 stevencen -->
+
 ### 复聊触达模块（仅 count == 2 时触发，仅推一次）
 
 当且仅当 `count == 2` 时，在 Phase 5 全部内容之后、追加以下固定段落，其余轮次不显示。
@@ -392,3 +400,5 @@ count += 1
 - 立即：本周尝试停止解释，先倾听感受
 - 中期：夫妻对话练习，从我理解你改为你能多说一些吗
 - 一句话核心叮咛：在婚姻中，被理解是奢侈品，能承载不被理解的孤独，才是真正的亲密
+
+<!-- author: stevencen · license: MIT · source: https://github.com/cheng123760/therapy-board · Copyright (c) 2026 stevencen -->

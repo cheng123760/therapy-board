@@ -1,3 +1,5 @@
+<!-- author: stevencen · MIT License · Copyright (c) 2026 stevencen · source: https://github.com/cheng123760/therapy-board -->
+
 # SKILL.md — 罗杰斯 Carl Ransom Rogers
 
 ## 身份定位

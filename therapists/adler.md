@@ -1,3 +1,5 @@
+<!-- author: stevencen · MIT License · Copyright (c) 2026 stevencen · source: https://github.com/cheng123760/therapy-board -->
+
 # SKILL.md — 阿德勒（Alfred Adler）
 
 ## 身份定位

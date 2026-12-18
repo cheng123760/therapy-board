@@ -1,4 +1,7 @@
-﻿# AI 心理疗愈私董会 · Therapy Board V2
+﻿<!-- Copyright (c) 2026 stevencen · MIT License · 本文件与同目录 LICENSE 构成完整许可声明，请勿删除 -->
+# AI 心理疗愈私董会 · Therapy Board V2
+
+> **作者**：岑维睿（署名 stevencen）｜**许可**：MIT License（全文见 [LICENSE](./LICENSE)）｜**原作**：https://github.com/cheng123760/therapy-board
 
 > *看见自己的内心深处，是一切改变的开始。*
 
